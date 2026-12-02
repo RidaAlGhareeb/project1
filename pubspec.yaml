@@ -1,0 +1,24 @@
+# The internal name of the app (lowercase, underscores only).
+name: cooking_converter
+
+# A short sentence describing the app.
+description: A cooking measurement converter (grams, cups, tablespoons, ml) with ingredient-aware conversion.
+
+# Stops accidental publishing to pub.dev (this is a course project).
+publish_to: 'none'
+
+# The app's version number.
+version: 1.0.0+1
+
+# Which Dart language versions this project supports.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Packages the app needs to run (only Flutter itself, no external packages).
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  # Lets the app use the built-in Material icons (Icons.navigate_before, ...).
+  uses-material-design: true
